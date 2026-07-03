@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaskFlow AI - Premium AI-powered productivity platform to automate tasks, schedule smartly, and collaborate in real-time. Boost your productivity today.">
+  <title>TaskFlow AI | Premium AI Productivity Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="blob blob-primary" aria-hidden="true"></div>
+  <div class="blob blob-secondary" aria-hidden="true"></div>
+  <div class="blob blob-accent" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="nav-container">
+      <a href="#home" class="logo" aria-label="TaskFlow AI Home">
+        <div class="logo-icon" aria-hidden="true"></div>
+        TaskFlow AI
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Toggle Navigation Menu">
+        <span class="hamburger"></span>
+      </label>
+
+      <nav class="nav-menu">
+        <ul class="nav-menu-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#pricing" class="btn btn-secondary btn-nav">Sign In</a>
+        <a href="#pricing" class="btn btn-primary btn-nav">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge" aria-label="New Release Info">Now in Public Beta</span>
+          <h1 class="hero-title">Boost Your Productivity with TaskFlow AI</h1>
+          <p class="hero-subtitle">
+            TaskFlow AI automates your workflows, organizes daily schedules, and syncs across teams. Let artificial intelligence run your routines while you focus on creativity.
+          </p>
+          <div class="hero-ctas">
+            <a href="#pricing" class="btn btn-primary">Start Free Today</a>
+            <a href="#features" class="btn btn-secondary">Learn More</a>
+          </div>
+          
+          <div class="hero-proof">
+            <div class="hero-avatars" aria-hidden="true">
+              <div class="hero-avatar">A</div>
+              <div class="hero-avatar">K</div>
+              <div class="hero-avatar">M</div>
+              <div class="hero-avatar">T</div>
+            </div>
+            <p class="hero-proof-text">Joined by over <strong>50,000+</strong> builders worldwide.</p>
+          </div>
+        </div>
+
+        <div class="hero-image-container">
+          <div class="floating-glass-card fg-card-1" aria-hidden="true">
+            <div class="fg-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div class="fg-details">
+              <p>AI Efficiency</p>
+              <h4>+142% Speedup</h4>
+            </div>
+          </div>
+
+          <div class="floating-glass-card fg-card-2" aria-hidden="true">
+            <div class="fg-icon fg-icon-accent">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div class="fg-details">
+              <p>Time Saved</p>
+              <h4>18 hrs / week</h4>
+            </div>
+          </div>
+
+          <div class="hero-dashboard-mockup">
+            <div class="dashboard-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="dashboard-screen">
+              <div class="screen-row">
+                <div class="screen-col">
+                  <div class="screen-card-value w-50 blue"></div>
+                  <div class="screen-card-value w-100"></div>
+                </div>
+                <div class="screen-col">
+                  <div class="screen-card-value w-75 accent"></div>
+                  <div class="screen-card-value w-100"></div>
+                </div>
+              </div>
+              <div class="screen-chart">
+                <div class="screen-card-value w-50"></div>
+                <div class="chart-bars">
+                  <div class="chart-bar h-40"></div>
+                  <div class="chart-bar h-70"></div>
+                  <div class="chart-bar h-55"></div>
+                  <div class="chart-bar h-90"></div>
+                  <div class="chart-bar h-35"></div>
+                  <div class="chart-bar h-80"></div>
+                  <div class="chart-bar h-60"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header text-center max-w-2xl">
+          <span class="badge">Unmatched Power</span>
+          <h2 class="section-title">Designed for Fast-Growing Teams</h2>
+          <p class="section-subtitle">
+            Get more done in less time. Explore the comprehensive features of our AI-driven productivity suite.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-card-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">AI Task Automation</h3>
+            <p class="feature-card-desc">Let AI trigger actions, categorize items, assign developers, and notify Slack dynamically.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Smart Scheduling</h3>
+            <p class="feature-card-desc">An intelligent calendar that scans tasks and books focus blocks to optimize your day.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Cloud Synchronization</h3>
+            <p class="feature-card-desc">Instantly sync your workspaces, document updates, and status tags on all active hardware.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Team Collaboration</h3>
+            <p class="feature-card-desc">Bring developers, copywriters, and designers onto one canvas. Co-edit project scopes live.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2z" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Real-Time Analytics</h3>
+            <p class="feature-card-desc">Visualize bottlenecks, sprint velocity charts, and daily goal charts inside interactive graphs.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Enterprise Security</h3>
+            <p class="feature-card-desc">Bank-grade TLS 1.3 encryption, SOC2 Type II compliance, and detailed access log sheets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-graphic-container">
+            <div class="about-graphic-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="about-graphic-title">Pipeline Monitoring</span>
+            </div>
+            <div class="graphic-list">
+              <div class="graphic-item">
+                <span class="graphic-check">✔</span>
+                <div class="graphic-bar">
+                  <div class="graphic-bar-line color"></div>
+                  <div class="graphic-bar-line short"></div>
+                </div>
+              </div>
+              <div class="graphic-item">
+                <span class="graphic-check graphic-check-primary">✔</span>
+                <div class="graphic-bar">
+                  <div class="graphic-bar-line color graphic-bar-line-accent"></div>
+                  <div class="graphic-bar-line mid"></div>
+                </div>
+              </div>
+              <div class="graphic-item">
+                <span class="graphic-check">✔</span>
+                <div class="graphic-bar">
+                  <div class="graphic-bar-line full"></div>
+                  <div class="graphic-bar-line short"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="badge badge-secondary">About Product</span>
+          <h2 class="section-title">The Workspace Designed for the Future</h2>
+          <p class="about-desc">
+            TaskFlow AI reimagines organizational flow. By merging task tracking, team communication, and predictive AI, we eliminate modern tab overload. We believe business operations should run smoothly, securely, and seamlessly.
+          </p>
+          
+          <div class="about-mission-vision">
+            <p><strong>Our Mission:</strong> To give back 1 million focus hours to creative teams every single week.</p>
+            <p><strong>Our Vision:</strong> A world where manual data entry and routine organization are fully handled by AI.</p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <div class="highlight-icon">🚀</div>
+              <h4 class="highlight-title">Fast</h4>
+              <p class="highlight-desc">Sub-100ms loading speeds globally.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🔒</div>
+              <h4 class="highlight-title">Secure</h4>
+              <p class="highlight-desc">End-to-end data encryption always.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">✨</div>
+              <h4 class="highlight-title">Easy</h4>
+              <p class="highlight-desc">Intuitive, zero-setup onboarding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Happy Users</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number">120+</div>
+            <div class="stat-label">Countries</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">Server Uptime</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Customer Support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header text-center max-w-2xl">
+          <span class="badge">Success Stories</span>
+          <h2 class="section-title">Loved by Innovators Worldwide</h2>
+          <p class="section-subtitle">
+            See how scaling teams use TaskFlow AI to break routine loops and streamline sprint deliveries.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-rating" aria-label="5 star rating">★★★★★</div>
+              <p class="testimonial-text">
+                "Moving our startup's engineering pipeline to TaskFlow AI saved us hours of planning daily. The auto-assign feature has removed sprint bottleneck friction."
+              </p>
+            </div>
+            <div class="testimonial-user">
+              <div class="testimonial-avatar">SA</div>
+              <div class="testimonial-details">
+                <h4>Sarah Jenkins</h4>
+                <p>VP of Engineering at LinearFlow</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-rating" aria-label="5 star rating">★★★★★</div>
+              <p class="testimonial-text">
+                "Our marketing team relies on the smart scheduling engine. It automatically books collaborative calendar sprints without manual email negotiation loops."
+              </p>
+            </div>
+            <div class="testimonial-user">
+              <div class="testimonial-avatar">MR</div>
+              <div class="testimonial-details">
+                <h4>Marcus Rivera</h4>
+                <p>Co-Founder at CreativeHQ</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-rating" aria-label="5 star rating">★★★★★</div>
+              <p class="testimonial-text">
+                "TaskFlow AI's glassmorphic UI is as beautiful as it is fast. Standard dashboard screens load instantly. High security logs make compliance audits easy."
+              </p>
+            </div>
+            <div class="testimonial-user">
+              <div class="testimonial-avatar">EL</div>
+              <div class="testimonial-details">
+                <h4>Emma Lindgren</h4>
+                <p>Chief Product Officer at ApexSaaS</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-header text-center max-w-2xl">
+          <span class="badge badge-secondary">Flexible Plans</span>
+          <h2 class="section-title">Pricing Tailored to Your Growth</h2>
+          <p class="section-subtitle">
+            Choose the tier that matches your current sprint speed. Scale seamlessly when your team grows.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3 class="pricing-plan">Basic</h3>
+            <div class="pricing-price">$0 <span>/ mo</span></div>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">✔</span> Up to 5 team members</li>
+              <li><span class="pricing-check">✔</span> 2 GB cloud storage</li>
+              <li><span class="pricing-check">✔</span> Basic AI integrations</li>
+              <li><span class="pricing-check">✔</span> Community support center</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-pricing">Get Started</a>
+          </div>
+
+          <div class="pricing-card premium-plan">
+            <span class="popular-badge">Most Popular</span>
+            <h3 class="pricing-plan pricing-plan-featured">Pro</h3>
+            <div class="pricing-price">$29 <span>/ mo</span></div>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">✔</span> Unlimited team members</li>
+              <li><span class="pricing-check">✔</span> 50 GB secure cloud storage</li>
+              <li><span class="pricing-check">✔</span> Advanced Task Automation</li>
+              <li><span class="pricing-check">✔</span> Smart Calendar Engine</li>
+              <li><span class="pricing-check">✔</span> Real-Time analytics charts</li>
+              <li><span class="pricing-check">✔</span> Priority 24/7 support line</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-pricing">Choose Pro Plan</a>
+          </div>
+
+          <div class="pricing-card">
+            <h3 class="pricing-plan">Enterprise</h3>
+            <div class="pricing-price">$99 <span>/ mo</span></div>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">✔</span> Everything in Pro tier</li>
+              <li><span class="pricing-check">✔</span> Unlimited cloud storage</li>
+              <li><span class="pricing-check">✔</span> SOC2 Compliance reports</li>
+              <li><span class="pricing-check">✔</span> Single Sign-On (SSO)</li>
+              <li><span class="pricing-check">✔</span> Dedicated success manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-pricing">Choose Enterprise</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container max-w-2xl">
+        <div class="section-header text-center">
+          <span class="badge">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Everything you need to know about setting up TaskFlow AI.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              What is TaskFlow AI?
+              <span class="faq-arrow">▼</span>
+            </summary>
+            <div class="faq-content">
+              TaskFlow AI is an AI-powered productivity workspace that combines task automation, smart calendar planning, and collaborative document canvases to streamline work pipelines.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Can I use it for free?
+              <span class="faq-arrow">▼</span>
+            </summary>
+            <div class="faq-content">
+              Yes, our Basic tier is 100% free and supports up to 5 members with essential task automation capabilities, making it ideal for small side projects.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Is my data secure?
+              <span class="faq-arrow">▼</span>
+            </summary>
+            <div class="faq-content">
+              Absolutely. We enforce SSL/TLS 1.3 protocols, encrypt all databases at rest with AES-256, and adhere to industry SOC2 compliance guidelines to protect customer IP.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Can teams collaborate?
+              <span class="faq-arrow">▼</span>
+            </summary>
+            <div class="faq-content">
+              Yes! Real-time co-authoring, comments, and task assignment alerts are fully supported across all devices, facilitating frictionless asynchronous cooperation.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Do you provide customer support?
+              <span class="faq-arrow">▼</span>
+            </summary>
+            <div class="faq-content">
+              We provide online community help for free tier accounts, 24/7 email assistance for Pro users, and dedicated success agents for our Enterprise customers.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Can I upgrade later?
+              <span class="faq-arrow">▼</span>
+            </summary>
+            <div class="faq-content">
+              You can upgrade, downgrade, or cancel your subscription plan at any time. Downgrades take effect at the end of your current billing cycle.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section cta">
+      <div class="container">
+        <div class="cta-banner text-center">
+          <h2>Ready to Boost Your Productivity?</h2>
+          <p class="max-w-2xl">
+            Join 50,000+ teams today and start automating your task routines. Zero credit card required to begin.
+          </p>
+          <a href="#pricing" class="btn btn-cta">Start Free Today</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <a href="#home" class="footer-logo">
+          <div class="footer-logo-icon" aria-hidden="true"></div>
+          TaskFlow AI
+        </a>
+        <p class="footer-desc">
+          Automate routines, schedule focus blocks, and coordinate developers on one secure workspace.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="TaskFlow AI Twitter">🐦</a>
+          <a href="#" class="social-icon" aria-label="TaskFlow AI GitHub">🐙</a>
+          <a href="#" class="social-icon" aria-label="TaskFlow AI LinkedIn">💼</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">API Guides</a></li>
+          <li><a href="#">Status Page</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to our weekly product updates and productivity tips.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed (Demo Mode)');">
+          <input type="email" class="newsletter-input" placeholder="Enter your email" aria-label="Email Address" required>
+          <button type="submit" class="btn btn-primary btn-newsletter">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 TaskFlow AI. All rights reserved. Built for SyntexHub Frontend Internship.</p>
+      <ul class="footer-legal-links">
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Privacy Settings</a></li>
+        <li><a href="#">Cookie Policies</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
